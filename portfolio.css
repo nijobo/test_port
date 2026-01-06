@@ -1,0 +1,195 @@
+/****** portfolio side ******/
+.tema_01_06 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  padding-bottom: 5%;
+
+  p {
+    grid-column: 1 / 2;
+    grid-row: 2 / 3;
+    justify-self: center;
+    align-self: start;
+  }
+
+  h2 {
+    grid-column: 1 / 2;
+    grid-row: 1 / 2;
+    place-self: center;
+    padding-top: 20%;
+  }
+}
+
+.port_top {
+  position: relative;
+  text-align: center;
+
+  h1 {
+    justify-self: center;
+    font-size: 5rem;
+  }
+
+  h3 {
+    justify-self: center;
+    font-size: 2rem;
+    color: var(--golden);
+  }
+}
+
+.port_main {
+  margin-left: 10%;
+  margin-right: 10%;
+}
+
+.hero_port {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  /* grid-column: 2 / 4;
+  grid-row: 2 / 4;
+  z-index: 10; */
+}
+
+.port_top_mobil {
+  opacity: 50%;
+}
+
+.port_text {
+  padding-left: 13%;
+  padding-right: 13%;
+  padding-bottom: 10%;
+
+  p {
+    padding-bottom: 3%;
+  }
+
+  h4 {
+    padding-bottom: 2%;
+    color: var(--golden);
+    font-size: larger;
+  }
+}
+
+.port_top_desk {
+  display: none;
+}
+
+.alle_port {
+  img {
+    padding-bottom: 5%;
+  }
+
+  button {
+    margin-bottom: 10%;
+    margin-left: 40%;
+    margin-right: 40%;
+    width: 40%;
+  }
+}
+
+.more_more {
+  background-color: var(--golden);
+  border: none;
+  border-radius: 20px;
+  color: #000000;
+  cursor: pointer;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 1rem;
+  padding: 10px 20px;
+  margin-top: 5%;
+  transition: background-color 0.3s;
+  max-width: 100px;
+
+  a {
+    text-decoration: none;
+    color: #000000;
+  }
+}
+
+video {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+}
+
+/*** YT ***/
+.yt_video {
+  width: 100%;
+  height: auto;
+  margin-top: 5%;
+}
+
+.pic_port {
+  margin-bottom: 5%;
+  img {
+    margin-bottom: 5%;
+  }
+}
+
+/****** Portfolio desk ******/
+
+@media (min-width: 800px) {
+  .port_top_mobil {
+    display: none;
+  }
+
+  .port_top_desk {
+    display: block;
+    width: 100%;
+    height: auto;
+    opacity: 50%;
+  }
+
+  .port_hero {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 10;
+  }
+
+  .port_text {
+    padding-top: 20%;
+  }
+
+  .tema_01_06 {
+    place-self: center;
+
+    h2 {
+      font-size: 7rem;
+    }
+    p {
+      padding-bottom: 2%;
+      font-size: 3rem;
+    }
+  }
+  .alle_port {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .yt_video {
+    height: 400px;
+  }
+  .pic_port {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3%;
+
+    img {
+      max-width: auto;
+      height: auto;
+    }
+  }
+  .pic_one {
+    img {
+      width: 70%;
+      height: auto;
+      place-self: center;
+      padding-bottom: 10%;
+    }
+  }
+
+  .myvideo {
+    margin-top: 10%;
+  }
+}

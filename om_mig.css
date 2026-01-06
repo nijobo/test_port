@@ -1,0 +1,78 @@
+/****** Om mig ******/
+.om_top {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr 1fr 1fr;
+  background-color: #d9d9d9;
+}
+
+.logo_type {
+  grid-column: 1 / 5;
+  grid-row: 2 / 5;
+  z-index: 2;
+}
+
+.headshot {
+  grid-column: 3 / 6;
+  grid-row: 1 / 5;
+  z-index: 1;
+}
+.om_mig {
+  padding-top: 10%;
+  padding-left: 10%;
+  padding-right: 10%;
+  text-wrap: wrap;
+
+  h1 {
+    font-size: 3.5rem;
+    place-self: center;
+    padding-bottom: 5%;
+  }
+}
+
+.lob {
+  padding-bottom: 5%;
+  padding-top: 5%;
+}
+
+.bungy_video {
+  margin-bottom: 5%;
+  margin-top: 5%;
+}
+
+video {
+  width: 100%;
+  aspect-ratio: 8 / 9;
+}
+
+@media (min-width: 800px) {
+  .om_top {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    background-color: #d9d9d9;
+
+    .logo_type {
+      grid-column: 1 / 4;
+      grid-row: 1 / 4;
+      z-index: 2;
+      place-self: end;
+    }
+
+    .headshot {
+      grid-column: 3 / 5;
+      grid-row: 1 / 4;
+      z-index: 1;
+    }
+  }
+
+  .om_mig {
+    width: 60%;
+    margin-left: 15%;
+  }
+
+  video {
+    width: 50%;
+    margin-left: 20%;
+  }
+}
